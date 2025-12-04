@@ -12,13 +12,13 @@
 </head>
 <body>
 
-    <!-- Navigation -->
     <nav class="navbar">
         <div class="container nav-container">
             <a href="#" class="logo">Info<span class="highlight">Work</span></a>
             <div class="nav-links">
                 <a href="#problema">Beneficios</a>
                 <a href="#servicios">Servicios</a>
+                <a href="#blog">Blog</a>
                 <a href="#nosotros">Nosotros</a>
                 <a href="#faq">FAQ</a>
             </div>
@@ -26,37 +26,71 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
     <header class="hero">
-        <div class="container hero-container">
-            <div class="hero-content">
-                <div class="badge">Talento UCT Validado</div>
-                <h1>Rompemos el círculo vicioso: Talento joven validado académicamente para empresas que buscan crecer.</h1>
-                <p class="hero-subtitle">¿Necesitas soluciones tecnológicas accesibles? Conecta con estudiantes certificados y obtén desarrollo web y soporte a precios justos.</p>
-                <div class="hero-cta">
-                    <a href="#servicios" class="btn btn-primary">Publica tu Primer Proyecto (Gratis)</a>
+        <div class="container">
+            <div class="carousel-container">
+                <div class="carousel-slide active">
+                    <div class="hero-container">
+                        <div class="hero-content">
+                            <div class="badge">El Problema</div>
+                            <h1>¿Necesitas experiencia laboral? ¿Buscas soluciones tecnológicas accesibles?</h1>
+                            <p class="hero-subtitle">El mercado actual no conecta estas dos necesidades... hasta ahora.</p>
+                            <div class="hero-cta">
+                                <a href="#servicios" class="btn btn-primary">Publica tu Primer Proyecto (Gratis)</a>
+                            </div>
+                        </div>
+                        <div class="hero-visual">
+                            <img src="images/slide1-problema.jpg" alt="La Brecha de Experiencia" class="carousel-image">
+                        </div>
+                    </div>
                 </div>
-            </div>
-            <div class="hero-visual">
-                <div class="abstract-shape shape-1"></div>
-                <div class="abstract-shape shape-2"></div>
-                <div class="code-card glass">
-                    <div class="code-header">
-                        <span class="dot red"></span>
-                        <span class="dot yellow"></span>
-                        <span class="dot green"></span>
+
+                <div class="carousel-slide">
+                    <div class="hero-container">
+                        <div class="hero-content">
+                            <div class="badge">Nuestro Propósito</div>
+                            <h1>Rompemos el círculo vicioso</h1>
+                            <p class="hero-subtitle">Talento joven validado académicamente para empresas que buscan crecer sin gastar de más.</p>
+                            <div class="hero-cta">
+                                <a href="#servicios" class="btn btn-primary">Publica tu Primer Proyecto (Gratis)</a>
+                            </div>
+                        </div>
+                        <div class="hero-visual">
+                            <img src="images/slide2-proposito.jpg" alt="Conexión de Valor" class="carousel-image">
+                        </div>
                     </div>
-                    <div class="code-content">
-                        <div class="line"><span class="keyword">const</span> <span class="var">solution</span> = <span class="keyword">new</span> <span class="type">InfoWork</span>();</div>
-                        <div class="line"><span class="var">solution</span>.<span class="method">connect</span>(<span class="string">'PYME'</span>, <span class="string">'Talento'</span>);</div>
-                        <div class="line"><span class="comment">// Resultado: Crecimiento garantizado</span></div>
+                </div>
+
+                <div class="carousel-slide">
+                    <div class="hero-container">
+                        <div class="hero-content">
+                            <div class="badge">La Solución</div>
+                            <h1>InfoWork: La primera plataforma de micro-trabajos exclusiva para estudiantes de informática</h1>
+                            <p class="hero-subtitle">Seguridad en pagos, experiencia certificada y precios justos.</p>
+                            <div class="hero-cta">
+                                <a href="#servicios" class="btn btn-primary">Publica tu Primer Proyecto (Gratis)</a>
+                            </div>
+                        </div>
+                        <div class="hero-visual">
+                            <img src="images/slide3-solucion.jpg" alt="InfoWork Plataforma" class="carousel-image">
+                        </div>
                     </div>
+                </div>
+
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev" aria-label="Anterior">‹</button>
+                    <button class="carousel-btn next" aria-label="Siguiente">›</button>
+                </div>
+
+                <div class="carousel-indicators">
+                    <span class="indicator active" data-slide="0"></span>
+                    <span class="indicator" data-slide="1"></span>
+                    <span class="indicator" data-slide="2"></span>
                 </div>
             </div>
         </div>
     </header>
 
-    <!-- Value Proposition -->
     <section id="problema" class="section value-prop">
         <div class="container">
             <h2 class="section-title">¿Por qué elegir InfoWork?</h2>
@@ -80,66 +114,111 @@
         </div>
     </section>
 
-    <!-- Services (Product) -->
     <section id="servicios" class="section services">
         <div class="container">
-            <h2 class="section-title">Nuestro Producto Estrella</h2>
-            <div class="product-card glass">
-                <div class="product-header">
-                    <h3>Pack Despegue Digital</h3>
-                    <div class="price">$280.000 <span class="currency">CLP</span></div>
-                    <span class="payment-type">Pago único</span>
+            <h2 class="section-title">Nuestros Planes</h2>
+            <div class="grid-3">
+                <div class="product-card glass">
+                    <div class="product-header">
+                        <h3>Pack Web Inicial</h3>
+                        <div class="price">$180.000 <span class="currency">CLP</span></div>
+                        <span class="payment-type">Versión Básica</span>
+                    </div>
+                    <div class="product-body">
+                        <p>Pensado para emprendedores con presupuestos ajustados que buscan una primera presencia digital funcional.</p>
+                        <ul class="feature-list">
+                            <li>✅ Home + 1 sección interna</li>
+                            <li>✅ Formulario de contacto básico</li>
+                            <li>✅ Optimización móvil estándar</li>
+                            <li>✅ Plazo: 10 días hábiles</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-sm btn-block">Elegir Inicial</a>
+                    </div>
                 </div>
-                <div class="product-body">
-                    <p>Sitio web corporativo responsivo, desarrollado por estudiantes de 3º y 4º año.</p>
-                    <ul class="feature-list">
-                        <li>✅ Home + 3 secciones internas</li>
-                        <li>✅ Diseño 100% Responsivo (Móvil/PC)</li>
-                        <li>✅ Hosting incluido por 1 año</li>
-                        <li>✅ Dominio .cl incluido por 1 año</li>
-                        <li>✅ Certificado de Seguridad SSL</li>
-                    </ul>
-                    <a href="#" class="btn btn-primary btn-block">Contratar Pack Ahora</a>
+
+                <div class="product-card glass recommended">
+                    <div class="badge-recommended">Recomendado</div>
+                    <div class="product-header">
+                        <h3>Pack Despegue Digital</h3>
+                        <div class="price">$280.000 <span class="currency">CLP</span></div>
+                        <span class="payment-type">Producto Estrella</span>
+                    </div>
+                    <div class="product-body">
+                        <p>Equilibrio perfecto entre precio, alcance y tiempo. Sitio web corporativo completo.</p>
+                        <ul class="feature-list">
+                            <li>✅ Home + 3 secciones internas</li>
+                            <li>✅ Diseño 100% Responsivo</li>
+                            <li>✅ Hosting + Dominio .cl (1 año)</li>
+                            <li>✅ Certificado SSL</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-block">Elegir Despegue</a>
+                    </div>
+                </div>
+
+                <div class="product-card glass">
+                    <div class="product-header">
+                        <h3>Pack Expansión</h3>
+                        <div class="price">$420.000 <span class="currency">CLP</span></div>
+                        <span class="payment-type">Versión Avanzada</span>
+                    </div>
+                    <div class="product-body">
+                        <p>Orientado a PYMEs con mayor necesidad de personalización y robustez.</p>
+                        <ul class="feature-list">
+                            <li>✅ Home + 5 secciones internas</li>
+                            <li>✅ Integración WhatsApp Business</li>
+                            <li>✅ Panel autoadministrable simple</li>
+                            <li>✅ Reporte básico rendimiento</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-sm btn-block">Elegir Expansión</a>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- About Us -->
     <section id="nosotros" class="section about">
         <div class="container">
             <div class="about-content">
                 <h2 class="section-title">Quiénes Somos</h2>
-                <p class="mission">Somos estudiantes de la Facultad de Ingeniería de la UCT. Nuestra misión es ser la primera incubadora de experiencia laboral real que impulsa la economía de La Araucanía.</p>
-                
+                <p class="mission">Somos estudiantes de la Facultad de Ingeniería de la UCT comprometidos con transformar cómo se trabaja y se contrata tecnología en el sur de Chile. No somos solo una plataforma de freelance; somos la primera incubadora de experiencia laboral real que valida el talento joven mientras impulsa la economía local.</p>
+
                 <div class="team-grid">
                     <div class="team-member">
                         <div class="avatar">JC</div>
                         <h4>Juan Cárdenas</h4>
+                        <p class="team-role">Operaciones y Alianzas Estratégicas</p>
+                        <p class="team-desc">Conecta la universidad con el sector productivo regional</p>
                     </div>
                     <div class="team-member">
                         <div class="avatar">PC</div>
                         <h4>Paolo Castañón</h4>
+                        <p class="team-role">Desarrollo Tecnológico</p>
+                        <p class="team-desc">Responsable de la arquitectura de la plataforma</p>
                     </div>
                     <div class="team-member">
                         <div class="avatar">SE</div>
                         <h4>Sebastián Esparza</h4>
+                        <p class="team-role">Gestión de Talento y Comunidad</p>
+                        <p class="team-desc">Valida competencias y asegura la calidad del talento</p>
                     </div>
                     <div class="team-member">
                         <div class="avatar">SM</div>
                         <h4>Sebastián Muñoz</h4>
+                        <p class="team-role">Estrategia Comercial y Marketing</p>
+                        <p class="team-desc">Traduce necesidades de PYMEs en requerimientos técnicos</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Testimonials -->
     <section class="section testimonials">
         <div class="container">
             <div class="testimonial-card glass">
                 <div class="quote">"</div>
                 <p class="testimonial-text">Excelente trabajo. El estudiante fue muy prolijo y el sitio carga rapidísimo. Me ahorré casi 400 mil pesos.</p>
+                <div class="quote-end">"</div>
+                
                 <div class="client-info">
                     <strong>Cliente: Taller Mecánico San Pedro</strong>
                     <div class="stars">⭐⭐⭐⭐⭐</div>
@@ -148,11 +227,61 @@
         </div>
     </section>
 
-    <!-- FAQ -->
+    <section id="blog" class="section blog">
+        <div class="container">
+            <h2 class="section-title">Blog InfoWork</h2>
+            <p class="blog-subtitle">Recursos y consejos para PYMEs que buscan digitalizar su negocio</p>
+
+            <div class="blog-grid">
+                <article class="blog-card glass">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=800&h=400&fit=crop" alt="Contratar freelancer" />
+                        <span class="blog-category">Guías</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>5 claves para contratar un freelancer sin ser experto en tecnología</h3>
+                        <p class="blog-excerpt">
+                            Descubre cómo redactar requerimientos técnicos claros y qué exigir en los entregables
+                            para asegurar el cumplimiento de tu proyecto, sin necesidad de ser un experto.
+                        </p>
+                        <div class="blog-meta">
+                            <span class="blog-date">📅 Noviembre 2025</span>
+                            <span class="blog-reading-time">⏱️ 5 min lectura</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Leer más</a>
+                    </div>
+                </article>
+
+                <article class="blog-card glass">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&h=400&fit=crop" alt="Estudiante desarrollador" />
+                        <span class="blog-category">Estrategia</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>¿Por qué un estudiante de últimos años es la mejor inversión para tu PYME?</h3>
+                        <p class="blog-excerpt">
+                            Conoce las ventajas competitivas de contratar talento joven: acceso a nuevas ideas,
+                            flexibilidad y costos ajustados a la realidad de las PYMEs regionales.
+                        </p>
+                        <div class="blog-meta">
+                            <span class="blog-date">📅 Noviembre 2025</span>
+                            <span class="blog-reading-time">⏱️ 4 min lectura</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-sm">Leer más</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
     <section id="faq" class="section faq">
         <div class="container">
             <h2 class="section-title">Preguntas Frecuentes</h2>
-            <div class="faq-grid">
+                <div class="faq-grid">
+                <div class="faq-item glass">
+                    <h3>¿Qué pasa si el estudiante no cumple con el trabajo?</h3>
+                    <p>Tu dinero está seguro. Usamos un sistema de pago en garantía (Escrow). El pago final solo se libera al estudiante cuando tú apruebas el entregable. Además, InfoWork ofrece mediación académica en caso de disputas.</p>
+                </div>
                 <div class="faq-item glass">
                     <h3>¿Entregan factura?</h3>
                     <p>Sí, emitimos factura para que puedas descontar gastos en tu empresa.</p>
@@ -165,7 +294,6 @@
         </div>
     </section>
 
-    <!-- Footer -->
     <footer class="footer">
         <div class="container footer-content">
             <div class="footer-col">
@@ -190,6 +318,81 @@
             <p>&copy; 2025 InfoWork UCT. Todos los derechos reservados.</p>
         </div>
     </footer>
+
+    <a href="https://wa.me/56912345678" target="_blank" class="whatsapp-float" aria-label="Contactar por WhatsApp">
+        <svg width="40" height="40" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 0C7.163 0 0 7.163 0 16c0 2.825.739 5.479 2.031 7.781L0 32l8.438-2.219A15.935 15.935 0 0016 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333c-2.562 0-4.969-.731-7-1.988l-.5-.281-4.938 1.281 1.313-4.781-.344-.531A13.266 13.266 0 012.667 16c0-7.356 5.977-13.333 13.333-13.333S29.333 8.644 29.333 16 23.356 29.333 16 29.333z" fill="white"/>
+            <path d="M23.281 19.656c-.387-.194-2.281-1.125-2.637-1.25-.356-.125-.612-.187-.869.194-.256.375-1 1.25-1.225 1.506-.225.25-.45.281-.837.094-.387-.194-1.637-.606-3.119-1.931-1.15-1.031-1.925-2.306-2.15-2.694-.225-.387-.025-.594.169-.787.175-.169.387-.438.581-.656.194-.219.256-.375.387-.625.131-.25.069-.469-.031-.656-.1-.188-.869-2.094-1.194-2.869-.319-.75-.644-.644-.869-.656-.225-.013-.481-.019-.737-.019s-.675.094-1.031.469c-.356.375-1.35 1.319-1.35 3.212s1.381 3.725 1.575 3.981c.194.256 2.731 4.175 6.619 5.85.925.4 1.644.637 2.206.819.931.294 1.775.25 2.444.15.744-.112 2.281-.931 2.606-1.831.325-.9.325-1.669.225-1.831-.1-.169-.356-.269-.744-.462z" fill="white"/>
+        </svg>
+    </a>
+
+    <script>
+        // Carousel functionality
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-slide');
+        const indicators = document.querySelectorAll('.indicator');
+        const prevBtn = document.querySelector('.carousel-btn.prev');
+        const nextBtn = document.querySelector('.carousel-btn.next');
+
+        function showSlide(index) {
+            // Remove active class from all slides and indicators
+            slides.forEach(slide => slide.classList.remove('active'));
+            indicators.forEach(indicator => indicator.classList.remove('active'));
+
+            // Wrap around
+            if (index >= slides.length) currentSlide = 0;
+            if (index < 0) currentSlide = slides.length - 1;
+
+            // Add active class to current slide and indicator
+            slides[currentSlide].classList.add('active');
+            indicators[currentSlide].classList.add('active');
+        }
+
+        function nextSlide() {
+            currentSlide++;
+            showSlide(currentSlide);
+        }
+
+        function prevSlide() {
+            currentSlide--;
+            showSlide(currentSlide);
+        }
+
+        // Event listeners
+        if(prevBtn && nextBtn) {
+            nextBtn.addEventListener('click', nextSlide);
+            prevBtn.addEventListener('click', prevSlide);
+        }
+
+        // Indicator clicks
+        indicators.forEach((indicator, index) => {
+            indicator.addEventListener('click', () => {
+                currentSlide = index;
+                showSlide(currentSlide);
+            });
+        });
+
+        // Auto-play carousel every 5 seconds
+        let autoPlay = setInterval(nextSlide, 5000);
+
+        // Pause auto-play on hover
+        const carouselContainer = document.querySelector('.carousel-container');
+        if (carouselContainer) {
+            carouselContainer.addEventListener('mouseenter', () => {
+                clearInterval(autoPlay);
+            });
+
+            carouselContainer.addEventListener('mouseleave', () => {
+                autoPlay = setInterval(nextSlide, 5000);
+            });
+        }
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowLeft') prevSlide();
+            if (e.key === 'ArrowRight') nextSlide();
+        });
+    </script>
 
 </body>
 </html>
